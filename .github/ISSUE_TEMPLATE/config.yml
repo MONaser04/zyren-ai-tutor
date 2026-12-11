@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Launch ŽYREN AI Tutor (Live App)
+    url: https://tutor.zyrenframe.com
+    about: Open the live interactive Study Board directly in your browser.
+  - name: Get a Free Google Gemini API Key
+    url: https://aistudio.google.com/apikey
+    about: Create a free API key from Google AI Studio in under a minute.
