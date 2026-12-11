@@ -4,7 +4,7 @@
 
 # ŽYREN AI Tutor
 
-**A real-time voice & interactive whiteboard AI tutor — running directly in your browser.**
+**A real-time voice & interactive Study Board AI tutor — running directly in your browser.**
 
 [![Launch Live App](https://img.shields.io/badge/Try_Live-tutor.zyrenframe.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tutor.zyrenframe.com)
 [![Version](https://img.shields.io/badge/Release-v1.0-10B981?style=for-the-badge)](./CHANGELOG.md)
@@ -31,7 +31,7 @@
 
 ## Why I Built This
 
-While preparing for university and studying math on my own, I kept getting lost scrolling through long walls of AI text. I wanted a calm, real whiteboard I could talk to out loud, interrupt mid-sentence whenever something didn't click, and watch draw graphs and steps live.
+While preparing for university and studying math on my own, I kept getting lost scrolling through long walls of AI text. I wanted a calm, interactive dark Study Board I could talk to out loud, interrupt mid-sentence whenever something didn't click, and watch draw graphs and steps live.
 
 **ŽYREN AI Tutor (v1.0)** is what grew out of that personal experiment — a live multimodal Study Board that connects **directly from your browser to Google Gemini Live** using your own free Gemini API key.
 
@@ -43,10 +43,23 @@ Built to feel clear and approachable for every learner — from school students 
 
 <img src="https://tutor.zyrenframe.com/showcase/full-workspace-anatomy.png" alt="ŽYREN AI Tutor v1.0 — 5-Point Full Workspace Anatomy Guide" width="100%" />
 
-### Home Dashboard & Multimodal Study Planner
+### Home Dashboard, Multimodal Study Planner & Structured Study Paths
 Drop any **PDF, image, video, or YouTube link** — or describe a topic — to turn it into a structured multi-lesson Study Path with prepared slides:
 
-<img src="https://tutor.zyrenframe.com/showcase/full-dashboard-planner.png" alt="ŽYREN AI Tutor v1.0 — Home Dashboard and Multimodal Study Planner" width="100%" />
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://tutor.zyrenframe.com/showcase/full-dashboard-planner.png" alt="ŽYREN AI Tutor v1.0 — Home Dashboard and Multimodal Study Planner" width="100%" />
+      <br />
+      <strong>Home Dashboard &amp; Multimodal Study Planner</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://tutor.zyrenframe.com/showcase/full-study-plan-view.png" alt="ŽYREN AI Tutor v1.0 — Structured Study Plan with Prepared Slides" width="100%" />
+      <br />
+      <strong>Structured Study Plan &amp; Prepared Course Slides</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -97,7 +110,7 @@ Drop any **PDF, image, video, or YouTube link** — or describe a topic — to t
 
 1. **Open the live app:** [https://tutor.zyrenframe.com](https://tutor.zyrenframe.com)
 2. **Connect a free Google Gemini API key:** Click **Get API Key** to create one at [Google AI Studio](https://aistudio.google.com/apikey), paste it once, and click **Verify & Activate**.
-3. **Start studying live:** Click **New Whiteboard** (or drop a PDF into the **Study Planner**) and hit **Talk** — or type/upload directly in the bottom dock.
+3. **Start studying live:** Click **New Study Board** (or drop a PDF into the **Study Planner**) and hit **Talk** — or type/upload directly in the bottom dock.
 
 ---
 
@@ -107,7 +120,7 @@ Drop any **PDF, image, video, or YouTube link** — or describe a topic — to t
 
 ```mermaid
 flowchart LR
-  User["Learner Browser\n(Whiteboard, Audio, 3D WebGL, Pyodide WASM)"]
+  User["Learner Browser\n(Study Board, Audio, 3D WebGL, Pyodide WASM)"]
   Gemini["Google Gemini Live API\n(Direct Encrypted WebSocket)"]
   Local["Local Browser Storage\n(API Key & Session Vault)"]
 
