@@ -18,7 +18,7 @@ This roadmap tracks major upcoming milestones for **ŽYREN AI Tutor**. Prioritie
 - [ ] **Exportable Study Summaries:** One-click clean PDF study sheets combining slides, key formulas, and quiz results
 
 ## Exploring — v1.2+
-- [ ] **Interactive Physics & Chemistry Simulations** directly embedded as live whiteboard cards
+- [ ] **Interactive Physics & Chemistry Simulations** directly embedded as live study board cards
 - [ ] **Flashcard Deck Export** (Anki-compatible `.apkg` / CSV) generated automatically from Cognitive Memory checkpoints
 - [ ] **Classroom & Educator Templates** for structured lecture preparation
 
