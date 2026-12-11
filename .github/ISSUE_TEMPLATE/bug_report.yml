@@ -1,0 +1,45 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in ŽYREN AI Tutor
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **ŽYREN AI Tutor**!
+        **Important:** Never include your Gemini API key or private credentials in screenshots or text.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly and briefly.
+      placeholder: Example — When I uploaded a 10-page PDF on mobile Safari, the slide title overlapped...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open tutor.zyrenframe.com
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device & Platform
+      options:
+        - Desktop — Chrome / Edge / Brave
+        - Desktop — Firefox
+        - Desktop — Safari
+        - Mobile — Android
+        - Mobile — iOS / iPadOS
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Drag & drop screenshots here (make sure no API key is visible).

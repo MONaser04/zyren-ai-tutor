@@ -1,0 +1,31 @@
+name: Feature Request
+description: Suggest an improvement, new teaching tool, or subject workflow
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What study problem or workflow would this help with?
+      placeholder: Example — When studying organic chemistry, I'd love an interactive molecule card...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed idea
+      description: Describe how you'd love it to work on the Study Board or Study Planner.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Live Voice & AI Teaching
+        - Study Board & Drawing Tools
+        - Math, Graphs & Diagrams
+        - Code Workspace
+        - Study Planner & PDFs
+        - Mobile / Tablet UX
+        - Other
